@@ -1,0 +1,30 @@
+nav{
+    background-color: #007BFF;
+    height:30px
+}
+nav,h1{
+    margin:10px;
+}
+nav a{
+    
+    color:white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 35px;
+    text-decoration: none;
+}
+nav a:hover{
+    box-shadow: #007BFF;
+    color: #111827;
+}
+body{
+    background-color: #007BFF;
+    text-align: center;
+    justify-content: center;
+}
+div{
+    background-color: white;
+    width:50%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+}

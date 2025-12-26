@@ -1,0 +1,71 @@
+nav,h1{
+    margin:10px;
+}
+nav a{
+    color:#007BFF;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 35px;
+    text-decoration: none;
+}
+nav a:hover{
+    box-shadow: #007BFF;
+    color: #111827;
+}
+header{
+    background-color: #EFF6FF ;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    }
+    body{
+        background-color: #DBEAFE;
+    }
+    marquee{
+        background-color:#2563EB;
+        height: 50px;
+        font-size: 27px;
+        color: whitesmoke;
+        justify-content: center;
+    }
+    #one{
+        display: flex;
+        padding:20px;
+        gap: 20px;
+    }
+    .one{
+        background-color: #EFF6FF;
+        font-family:'',sans-serif ;
+        border-radius: 10px;
+        box-shadow:0 0 20px #EFF6FB;
+        width:300px;
+        
+        
+        color:#111827;
+    }
+    .two{
+        display:flex;
+        gap:20px;
+        text-align: center;
+        justify-content: center;
+        
+    }
+    #three,#four{
+        width: 250px;
+        background-color:#2563EB;
+        border-radius: 10px;
+        height:30px;
+        font-size: 20px;
+
+    }
+    a{
+        color: white;
+        text-decoration: none;
+
+}
+    footer{
+        background-color: #2563EB;
+        color: #EFF6FB;
+        text-align: center;
+    }

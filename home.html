@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Portal</title>
+  <link rel="stylesheet" href="home.css">
+
+  <style>
+    /* Timer styling */
+    .timer {
+      position: fixed;
+      bottom: 70px;
+      right: 20px;
+      background-color: #222;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 6px;
+      font-size: 14px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Job Portal</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="jobs.html">Jobs</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="contactus.html">Contact Us</a>
+      <a href="introduction.html">Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="center-box">
+      <h2>Find your dream Job Today.</h2>
+      <p>Search for best Jobs and find your dream Job Today</p>
+      <a href="#">Click here to search for jobs</a>
+    </div>
+  </main>
+
+  <!-- Timer Display -->
+  <div class="timer">
+    Time Spent: <span id="time">00:00:00</span>
+  </div>
+
+  <footer>
+    <p>© Jobs Portal 2025. All rights reserved to K L University Section - 04</p>
+  </footer>
+
+  <!-- JavaScript Timer -->
+  <script>
+    let seconds = 0;
+
+    function updateTimer() {
+      seconds++;
+
+      let hrs = Math.floor(seconds / 3600);
+      let mins = Math.floor((seconds % 3600) / 60);
+      let secs = seconds % 60;
+
+      document.getElementById("time").innerText =
+        String(hrs).padStart(2, '0') + ":" +
+        String(mins).padStart(2, '0') + ":" +
+        String(secs).padStart(2, '0');
+    }
+
+    setInterval(updateTimer, 1000);
+  </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #a492b6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+            text-align: center;
+        }
+        img {
+            width: 100px;
+            border-radius: 50%;
+        }
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px
+        }
+        button {
+            width: 95%;
+            padding: 10px;
+            background: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background: darkblue;
+        }
+        .forgot {
+            margin-top: 10px;
+            display: none;
+            color: red;
+            cursor: pointer;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    
+<div class="container">
+    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="User Image">
+    <h2>Login</h2>
+
+    <input type="text" id="name" placeholder="Enter Name">
+    <input type="password" id="pass" placeholder="Enter Password">
+
+    <button onclick="login()" href="home.html">Login</button>
+
+    <p class="forgot" id="forgot">Forgot Password?</p>
+</div>
+
+<script>
+    function login() {
+        var name = document.getElementById("name").value;
+        var pass = document.getElementById("pass").value;
+
+        if (name === "Admin" && pass === "1234") {
+            alert("Login Successful");
+            window.location.href = "home.html";   // ✅ Redirect
+        } else {
+            document.getElementById("forgot").style.display = "block";
+        }
+    }
+</script>
+
+
+</body>
+</html>
